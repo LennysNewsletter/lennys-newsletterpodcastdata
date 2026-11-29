@@ -1,7 +1,16 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-25T17:03:42.873896+00:00",
+  "generated_at": "2026-11-29T17:02:22.127829+00:00",
   "podcasts": [
+    {
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "filename": "podcasts/simon-willison-2.md",
+      "word_count": 14955,
+      "date": "2026-11-29",
+      "description": "Coding is solved—now what do we do?, covering product design, AI product work, and engineering tradeoffs.",
+      "guest": "Simon Willison",
+      "post_url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"
+    },
     {
       "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
       "filename": "podcasts/sherif-mansour.md",
@@ -429,15 +438,6 @@
       "date": "2026-01-11",
       "description": "But if you make a bunch of practitioners sit together and ask them, \"Is it important to build an actionable feedback loop for AI products?\" I think all of them will agree, covering AI product work, product design, and team leadership.",
       "guest": "Aishwarya Naresh Reganti + Kiriti Badam"
-    },
-    {
-      "title": "The high-growth handbook: Molly Graham’s frameworks for leading through chaos, change, and scale",
-      "filename": "podcasts/molly-graham.md",
-      "word_count": 17984,
-      "date": "2026-01-04",
-      "description": "Molly Graham has worked for some of tech’s most effective leaders, including Mark Zuckerberg, Sheryl Sandberg, Chamath Palihapitiya, and Bret Taylor. Today she leads Glue Club, a community for leaders navigating rapid scale, growth, and change.",
-      "guest": "Molly Graham",
-      "youtube_url": "https://www.youtube.com/watch?v=twzLDx9iers"
     }
   ],
   "newsletters": [
