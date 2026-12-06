@@ -1,7 +1,16 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-01T17:01:10.918551+00:00",
+  "generated_at": "2026-12-06T17:02:41.739826+00:00",
   "podcasts": [
+    {
+      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "filename": "podcasts/jack-gaul.md",
+      "word_count": 17911,
+      "date": "2026-12-06",
+      "description": "Why everyone is hiring forward deployed engineers, covering product design, team leadership, and B2B products.",
+      "guest": "Jack Gaul",
+      "post_url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role"
+    },
     {
       "title": "Coding is solved—now what do we do? | Simon Willison",
       "filename": "podcasts/simon-willison-2.md",
@@ -430,14 +439,6 @@
       "description": "How to set up and use Codex in VS Code and terminal environments for both simple and complex coding tasks.",
       "guest": "Alexander Embiricos",
       "youtube_url": "https://www.youtube.com/watch?v=xeZDHGjG5zM"
-    },
-    {
-      "title": "Aishwarya Naresh Reganti + Kiriti Badam",
-      "filename": "podcasts/aishwarya-naresh-reganti--kiriti-badam.md",
-      "word_count": 16521,
-      "date": "2026-01-11",
-      "description": "But if you make a bunch of practitioners sit together and ask them, \"Is it important to build an actionable feedback loop for AI products?\" I think all of them will agree, covering AI product work, product design, and team leadership.",
-      "guest": "Aishwarya Naresh Reganti + Kiriti Badam"
     }
   ],
   "newsletters": [
