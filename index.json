@@ -1,7 +1,16 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-06T17:02:41.739826+00:00",
+  "generated_at": "2026-12-13T17:04:52.091677+00:00",
   "podcasts": [
+    {
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "filename": "podcasts/jeff-patton.md",
+      "word_count": 14627,
+      "date": "2026-12-13",
+      "description": "What AI is not changing, covering team leadership, product design, and product strategy and execution.",
+      "guest": "Jeff Patton",
+      "post_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+    },
     {
       "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
       "filename": "podcasts/jack-gaul.md",
@@ -430,15 +439,6 @@
       "description": "Silicon Valley’s missing etiquette playbook, covering startup building, product design, and operator lessons.",
       "guest": "Sam Lessin",
       "youtube_url": "https://www.youtube.com/watch?v=KtKJ3A6DWTs"
-    },
-    {
-      "title": "The power user’s guide to Codex: parallelizing workflows, planning techniques, advanced context engineering tips, automating code reviews, and more | Alexander Embiricos",
-      "filename": "podcasts/alexander-embiricos.md",
-      "word_count": 17504,
-      "date": "2026-01-12",
-      "description": "How to set up and use Codex in VS Code and terminal environments for both simple and complex coding tasks.",
-      "guest": "Alexander Embiricos",
-      "youtube_url": "https://www.youtube.com/watch?v=xeZDHGjG5zM"
     }
   ],
   "newsletters": [
