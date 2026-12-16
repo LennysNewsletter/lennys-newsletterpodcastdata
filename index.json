@@ -1,7 +1,16 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-15T17:06:14.422543+00:00",
+  "generated_at": "2026-12-16T17:02:24.679609+00:00",
   "podcasts": [
+    {
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "filename": "podcasts/melvin-johnson.md",
+      "word_count": 14072,
+      "date": "2026-12-15",
+      "description": "Inside DeepMind’s non-stop push to win the frontier, covering measurement and analysis, product design, and team leadership.",
+      "guest": "Melvin Johnson",
+      "post_url": "https://www.lennysnewsletter.com/p/google-is-cooking"
+    },
     {
       "title": "A grounding conversation on what AI is not changing | Jeff Patton",
       "filename": "podcasts/jeff-patton.md",
@@ -430,15 +439,6 @@
       "description": "The complete AI workflow that lets non-technical people build real products in Cursor.",
       "guest": "Zevi Arnovitz",
       "youtube_url": "https://www.youtube.com/watch?v=1em64iUFt3U"
-    },
-    {
-      "title": "How to show up in any room with a low heart rate: Silicon Valley’s missing etiquette playbook | Sam Lessin",
-      "filename": "podcasts/sam-lessin.md",
-      "word_count": 19398,
-      "date": "2026-01-15",
-      "description": "Silicon Valley’s missing etiquette playbook, covering startup building, product design, and operator lessons.",
-      "guest": "Sam Lessin",
-      "youtube_url": "https://www.youtube.com/watch?v=KtKJ3A6DWTs"
     }
   ],
   "newsletters": [
